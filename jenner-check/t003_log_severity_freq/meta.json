@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_log_severity_freq",
+  "source_file": "runme.sas",
+  "source_blob_sha": "7beb27fe859ec03a987f23a4e21700f43f6f4f91",
+  "source_commit": "d0462e6a39e8b23e2f9d3e16f7a36e22de57a995",
+  "tier": "real_logic_mock_input",
+  "notes": "Severity classification using mp_abort's =: prefix-matching idiom (runme.sas), summarised with PROC FREQ and a filtered listing. Sample Viya log in input/."
+}

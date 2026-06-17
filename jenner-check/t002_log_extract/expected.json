@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-06-17T05:10:17Z",
+  "_captured_run_id": "r_019ed3fc6089747387b435baed186fbe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "First diagnostic line is 12"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_log_extract",
+  "source_file": "runme.sas",
+  "source_blob_sha": "7beb27fe859ec03a987f23a4e21700f43f6f4f91",
+  "source_commit": "d0462e6a39e8b23e2f9d3e16f7a36e22de57a995",
+  "tier": "real_logic_mock_input",
+  "notes": "Two-pass log extraction from mp_abort (runme.sas): find first WARNING/ERROR line via the =: prefix idiom, capture surrounding context. Runs against a sample Viya log shipped in input/."
+}

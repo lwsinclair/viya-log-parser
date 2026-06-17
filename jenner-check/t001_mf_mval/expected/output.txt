@@ -1,0 +1,7 @@
+
+  Setting            Resolved Value
+---------  ------------------------
+appLoc     /Public/sasjs/log-parser
+clientApp  SAS Studio
+missing
+

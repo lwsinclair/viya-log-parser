@@ -1,0 +1,24 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref LOGLOC assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref logloc (/tmp/work/jenner_temp_LOGLOC.tmp)
+NOTE: DATA _null_ completed. Output written to fileref logloc (/tmp/work/jenner_temp_LOGLOC.tmp)
+NOTE: DATA classified
+
+NOTE: Reading from fileref logloc (jenner_temp_LOGLOC.tmp)
+
+NOTE: Read 18 rows from logloc.
+NOTE: Wrote classified (18 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_severity.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=classified
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

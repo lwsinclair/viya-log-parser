@@ -1,0 +1,14 @@
+                                                   The FREQ Procedure
+
+severity    Frequency    Percent
+---------------------------------
+SOURCE             10     55.56
+NOTE                6     33.33
+ERROR               1      5.56
+WARNING             1      5.56
+
+severity                                    line
+--------  --------------------------------------
+WARNING   WARNING: Variable badvar not found.
+ERROR     ERROR: Libref NOWHERE is not assigned.
+

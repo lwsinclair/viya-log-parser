@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-06-17T05:10:17Z",
+  "_captured_run_id": "r_019ed3fc65a07c73a0d6fe5bfec8e774",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The FREQ Procedure"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,9 @@
+
+                                                                                                                    logmsg
+--------------------------------------------------------------------------------------------------------------------------
+var bmi badvar;
+var bmi badvar;|run;
+var bmi badvar;|run;|WARNING: Variable badvar not found.
+var bmi badvar;|run;|WARNING: Variable badvar not found.|NOTE: The PROCEDURE MEANS used real time 0.01 seconds.
+var bmi badvar;|run;|WARNING: Variable badvar not found.|NOTE: The PROCEDURE MEANS used real time 0.01 seconds.|data fail;
+

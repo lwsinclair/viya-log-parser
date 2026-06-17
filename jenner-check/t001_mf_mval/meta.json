@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_mf_mval",
+  "source_file": "runme.sas",
+  "source_blob_sha": "7beb27fe859ec03a987f23a4e21700f43f6f4f91",
+  "source_commit": "d0462e6a39e8b23e2f9d3e16f7a36e22de57a995",
+  "tier": "macro_caller",
+  "notes": "Caller for the mf_mval utility macro (transcribed from runme.sas, the SASjs core bundle). Resolves app-config macro variables, returning blank for undefined names. No external data."
+}

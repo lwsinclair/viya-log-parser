@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-17T05:10:17Z",
+  "_captured_run_id": "r_019ed3fc5a8e7e13b393a81ce3bfc8ee",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "appLoc resolved to /Public/sasjs/log-parser",
+    "clientApp resolved to SAS Studio"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
